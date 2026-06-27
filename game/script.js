@@ -7,7 +7,7 @@ const pic = localStorage.getItem("img");
 const board = document.getElementById("puzzleBoard");
 const tutorialModal = document.getElementById("tutorialModal");
 const sg = document.getElementById("startGame");
-let ad = new Audio("c.mp3");
+let ad = new Audio("/game/c.mp3");
 
 window.onload = () => {
   board.style.gridTemplateColumns = `repeat(${Math.sqrt(l)}, 1fr)`;

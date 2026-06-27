@@ -50,8 +50,8 @@ cropBtn.onclick = () => {
   puzzleBar.style.display = "flex";
 
   const canvas = cropper.getCroppedCanvas({
-    width: 2000,
-    height: 2000,
+    width: 800,
+    height: 800,
   });
 
   const dataURL = canvas.toDataURL("image/png");
