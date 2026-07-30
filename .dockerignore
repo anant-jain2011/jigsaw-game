@@ -1,0 +1,3 @@
+yarn create next-app@latest timeline --yes
+cd timeline
+yarn dev
